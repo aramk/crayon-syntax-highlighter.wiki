@@ -1,4 +1,5 @@
-erf   | erfer | erf
---------------------
-erf   | erfer | erf
-eferf | erf   | erfr
+dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
